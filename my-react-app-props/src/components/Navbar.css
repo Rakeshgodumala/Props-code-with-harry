@@ -1,0 +1,16 @@
+nav, ul{
+  display: flex;
+  background-color: beige;
+  
+}
+
+ul{
+
+  gap: 40px;
+
+  padding: 10px;
+}
+
+li{
+  list-style-type: none;
+}

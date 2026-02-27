@@ -1,0 +1,22 @@
+.card-item {
+  width: 200px;
+  border: 2px solid grey;
+  margin: 1%;
+  padding: 20px;
+  background-color: white;
+
+
+}
+
+.card-item h1 {
+  color: black;
+  font-size: 24px;
+}
+
+.card-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
